@@ -1,49 +1,54 @@
-/* ---------- Fonts (self-hosted, SIL Open Font License) ---------- */
+/* ---------- Fonts ----------
+   EVA Opening, EVA Episode, EVA Eyecatch, EVA Finale and EVA Relay are
+   open-source reconstructions of the English lettering in Evangelion (EVA Type).
+   Arimo is a Helvetica-style body face. Shippori Mincho B1 is used for the
+   small Japanese labels. Licenses are in ./fonts/. */
+
 @font-face {
-  font-family: 'Barlow Condensed';
-  src: url('./fonts/barlow-condensed-600.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Barlow Condensed';
-  src: url('./fonts/barlow-condensed-700.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Barlow Condensed';
-  src: url('./fonts/barlow-condensed-800.woff2') format('woff2');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Barlow Condensed';
-  src: url('./fonts/barlow-condensed-900.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('./fonts/ibm-plex-mono-400.woff2') format('woff2');
+  font-family: 'EVA Opening';
+  src: url('./fonts/EVA-Opening.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('./fonts/ibm-plex-mono-500.woff2') format('woff2');
-  font-weight: 500;
+  font-family: 'EVA Episode';
+  src: url('./fonts/EVA-Episode.woff2') format('woff2');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('./fonts/ibm-plex-mono-600.woff2') format('woff2');
+  font-family: 'EVA Eyecatch';
+  src: url('./fonts/EVA-Eyecatch.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EVA Finale';
+  src: url('./fonts/EVA-Finale.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EVA Relay';
+  src: url('./fonts/EVA-Relay.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Arimo';
+  src: url('./fonts/arimo-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Shippori Mincho B1';
+  src: url('./fonts/shippori-mincho-b1-600.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -63,9 +68,15 @@
   --amber: #ffb224;
   --green: #78f59c;
   --black: #0b0908;
-  --font-display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
-  --font-jp: 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif;
+  --font-hero: 'EVA Opening', 'Times New Roman', Georgia, serif;
+  --font-serif: 'EVA Finale', 'Times New Roman', Georgia, serif;
+  --font-episode: 'EVA Episode', 'Arimo', 'Helvetica Neue', Arial, sans-serif;
+  --font-eyecatch: 'EVA Eyecatch', 'Arimo', 'Helvetica Neue', Arial, sans-serif;
+  --font-relay: 'EVA Relay', 'Arimo', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Arimo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-jp: 'Shippori Mincho B1', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif;
+  --hero-size: clamp(4.8rem, 8.6vw, 9.2rem);
+  --hero-line: .86;
   --pad: clamp(16px, 2.2vw, 30px);
   --row-pad: clamp(18px, 2.2vw, 32px);
   --topbar-h: 64px;
@@ -93,8 +104,9 @@ body {
   overflow-x: hidden;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -153,8 +165,8 @@ p {
 
 .jp {
   font-family: var(--font-jp);
-  font-weight: 500;
-  letter-spacing: .08em;
+  font-weight: 600;
+  letter-spacing: .06em;
 }
 
 .skip-link {
@@ -162,12 +174,12 @@ p {
   top: -80px;
   left: 12px;
   z-index: 600;
-  padding: 10px 14px;
+  padding: 11px 14px;
   border: 0;
   background: var(--orange);
   color: var(--black);
-  font: 600 .68rem/1 var(--font-mono);
-  letter-spacing: .12em;
+  font: 400 .54rem/1 var(--font-relay);
+  letter-spacing: .05em;
   text-decoration: none;
   text-transform: uppercase;
   transition: top .15s ease;
@@ -188,7 +200,7 @@ p {
   padding: 9px 13px;
   background: var(--orange);
   color: var(--black);
-  font: 500 .68rem/1.5 var(--font-mono);
+  font: 400 .8rem/1.5 var(--font-body);
   text-align: center;
 }
 
@@ -248,12 +260,12 @@ html.boot-lock body {
   top: clamp(16px, 2.5vw, 28px);
   right: clamp(16px, 2.5vw, 28px);
   z-index: 2;
-  padding: 9px 13px;
+  padding: 10px 13px;
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--ink);
-  font: 600 .6rem/1 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .52rem/1 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
   cursor: pointer;
   transition: background-color .15s, color .15s, border-color .15s;
@@ -283,8 +295,8 @@ html.boot-lock body {
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
-  font: 500 .63rem/1.4 var(--font-mono);
-  letter-spacing: .15em;
+  font: 400 .52rem/1.5 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -297,7 +309,7 @@ html.boot-lock body {
 
 .boot-mark {
   flex: none;
-  width: clamp(44px, 6vw, 62px);
+  width: clamp(42px, 5.4vw, 58px);
   height: auto;
   fill: none;
   stroke: var(--orange);
@@ -307,8 +319,8 @@ html.boot-lock body {
 
 .boot-title {
   color: var(--ink);
-  font: 900 clamp(3.4rem, 8vw, 5.6rem)/.8 var(--font-display);
-  letter-spacing: -.01em;
+  font: 400 clamp(2.4rem, 4.2vw, 3.9rem)/1.02 var(--font-relay);
+  letter-spacing: .02em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -319,14 +331,14 @@ html.boot-lock body {
 
 .boot-log {
   display: grid;
-  gap: 7px;
-  max-width: 420px;
+  gap: 8px;
+  max-width: 440px;
   margin: 0;
   padding: 0;
   list-style: none;
-  color: #c9bfb2;
-  font: 500 .78rem/1.5 var(--font-mono);
-  letter-spacing: .04em;
+  color: #cfc5b8;
+  font: 400 .82rem/1.5 var(--font-body);
+  letter-spacing: 0;
 }
 
 .boot-line {
@@ -346,8 +358,8 @@ html.boot-lock body {
 
 .boot-line b {
   color: var(--green);
-  font-weight: 600;
-  letter-spacing: .12em;
+  font: 400 .54rem/1.4 var(--font-relay);
+  letter-spacing: .05em;
 }
 
 .boot-bar {
@@ -370,8 +382,8 @@ html.boot-lock body {
   justify-content: space-between;
   gap: 16px;
   color: var(--muted);
-  font: 500 .63rem/1.4 var(--font-mono);
-  letter-spacing: .15em;
+  font: 400 .52rem/1.5 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -405,15 +417,15 @@ html.boot-lock body {
   display: inline-flex;
   flex: none;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   color: var(--ink);
   text-decoration: none;
 }
 
 .brand-mark {
   flex: none;
-  width: 27px;
-  height: 33px;
+  width: 26px;
+  height: 32px;
   fill: none;
   stroke: var(--orange);
   stroke-width: 2.4;
@@ -423,13 +435,13 @@ html.boot-lock body {
 .brand-copy {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
 }
 
 .brand-main {
   color: var(--ink);
-  font: 900 1.7rem/.78 var(--font-display);
-  letter-spacing: .08em;
+  font: 400 2rem/.82 var(--font-hero);
+  letter-spacing: .015em;
   text-transform: uppercase;
 }
 
@@ -439,8 +451,9 @@ html.boot-lock body {
 
 .brand-sub {
   color: var(--muted);
-  font: 500 .6rem/1.2 var(--font-mono);
-  letter-spacing: .16em;
+  font: 400 .5rem/1.2 var(--font-relay);
+  letter-spacing: .04em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -449,10 +462,10 @@ html.boot-lock body {
   left: 50%;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   color: var(--muted);
-  font: 500 .64rem/1 var(--font-mono);
-  letter-spacing: .16em;
+  font: 400 .54rem/1 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
   white-space: nowrap;
   transform: translateX(-50%);
@@ -472,10 +485,11 @@ html.boot-lock body {
 .top-status {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   color: #b9e7c5;
-  font: 500 .64rem/1 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .54rem/1 var(--font-relay);
+  letter-spacing: .05em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -489,21 +503,21 @@ html.boot-lock body {
 .clock {
   display: flex;
   align-items: baseline;
-  gap: 6px;
+  gap: 7px;
   white-space: nowrap;
 }
 
 .clock time {
   color: var(--ink);
-  font: 700 1.4rem/.8 var(--font-display);
+  font: 400 1.12rem/.9 var(--font-relay);
   font-variant-numeric: tabular-nums;
-  letter-spacing: .07em;
+  letter-spacing: .04em;
 }
 
 .clock-zone {
   color: var(--dim);
-  font: 500 .58rem/1 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .48rem/1 var(--font-relay);
+  letter-spacing: .05em;
 }
 
 .hazard-line {
@@ -586,10 +600,10 @@ html.boot-lock body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 7px;
+  gap: 6px 7px;
   color: var(--muted);
-  font: 500 .66rem/1.5 var(--font-mono);
-  letter-spacing: .15em;
+  font: 400 .56rem/1.6 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -601,6 +615,12 @@ html.boot-lock body {
   background: var(--orange);
 }
 
+.kicker .jp {
+  font-size: .7rem;
+  line-height: 1.3;
+  color: #c8beb1;
+}
+
 .kicker-slash {
   color: var(--orange);
 }
@@ -608,15 +628,16 @@ html.boot-lock body {
 .file-no {
   flex: none;
   color: var(--dim);
-  font: 500 .6rem/1.4 var(--font-mono);
-  letter-spacing: .13em;
+  font: 400 .5rem/1.4 var(--font-relay);
+  letter-spacing: .05em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
 .hero-heading {
   position: relative;
-  margin-top: clamp(26px, 5.5vh, 62px);
-  padding-right: 22px;
+  margin-top: clamp(28px, 5.4vh, 58px);
+  padding-right: 24px;
 }
 
 .hero-title {
@@ -624,17 +645,18 @@ html.boot-lock body {
   flex-direction: column;
   align-items: flex-start;
   margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(5.4rem, 10.8vw, 11.5rem);
-  font-weight: 900;
-  line-height: .76;
-  letter-spacing: -.02em;
+  font-family: var(--font-hero);
+  font-size: var(--hero-size);
+  font-weight: 400;
+  line-height: var(--hero-line);
+  letter-spacing: 0;
   text-transform: uppercase;
 }
 
 .title-row {
   display: block;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .title-row--accent {
@@ -644,37 +666,36 @@ html.boot-lock body {
 }
 
 .title-slash {
-  margin-right: .015em;
   color: var(--orange);
-  font-size: .72em;
-  font-weight: 600;
   line-height: .8;
 }
 
 .title-num {
   color: var(--orange);
-  letter-spacing: -.015em;
 }
 
 .hero-vertical {
   position: absolute;
-  top: 6px;
+  top: 4px;
   right: 0;
   padding-left: 8px;
   border-left: 1px solid var(--line-strong);
   color: var(--orange);
-  font-size: .68rem;
+  font-family: var(--font-jp);
+  font-size: .72rem;
+  font-weight: 600;
   line-height: 1;
-  letter-spacing: .32em;
+  letter-spacing: .3em;
   white-space: nowrap;
   writing-mode: vertical-rl;
 }
 
 .hero-lead {
   max-width: 36ch;
-  margin: clamp(18px, 3vh, 28px) 0 0;
+  margin: clamp(18px, 2.8vh, 26px) 0 0;
   color: #c8beb1;
-  font: 400 .84rem/1.65 var(--font-mono);
+  font: 400 .9rem/1.6 var(--font-body);
+  letter-spacing: 0;
 }
 
 .hero-lead em {
@@ -685,11 +706,11 @@ html.boot-lock body {
 
 .triad {
   margin-top: auto;
-  padding-top: clamp(24px, 4vh, 44px);
+  padding-top: clamp(20px, 3.6vh, 40px);
 }
 
 .triad-box {
-  padding: 12px 0 9px;
+  padding: 12px 0 10px;
   border-top: 1px solid var(--line-strong);
   border-bottom: 1px solid var(--line);
 }
@@ -701,8 +722,8 @@ html.boot-lock body {
   gap: 12px;
   margin-bottom: 7px;
   color: var(--dim);
-  font: 500 .6rem/1.4 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .52rem/1.5 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -712,12 +733,13 @@ html.boot-lock body {
 
 .node {
   display: grid;
-  grid-template-columns: 22px 88px minmax(50px, 1fr) 36px;
+  grid-template-columns: 24px 98px minmax(50px, 1fr) 42px;
   align-items: center;
   gap: 8px;
   padding: 4px 0;
-  font: 500 .63rem/1.4 var(--font-mono);
-  letter-spacing: .08em;
+  font: 400 .55rem/1.5 var(--font-relay);
+  letter-spacing: .03em;
+  text-transform: uppercase;
 }
 
 .node-id {
@@ -752,8 +774,8 @@ html.boot-lock body {
 .readout {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  margin: clamp(14px, 2vh, 20px) 0 0;
+  gap: 10px;
+  margin: clamp(12px, 2vh, 18px) 0 0;
   padding-top: 12px;
   border-top: 1px solid var(--line-strong);
 }
@@ -764,17 +786,16 @@ html.boot-lock body {
 
 .readout dt {
   color: var(--dim);
-  font: 500 .58rem/1.3 var(--font-mono);
-  letter-spacing: .16em;
+  font: 400 .5rem/1.3 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
 .readout dd {
-  margin: 4px 0 0;
+  margin: 5px 0 0;
   color: var(--ink);
-  font: 700 1.35rem/.9 var(--font-display);
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  font: 400 1.5rem/1 var(--font-serif);
+  letter-spacing: .015em;
   white-space: nowrap;
 }
 
@@ -802,7 +823,7 @@ html.boot-lock body {
   align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
-  padding: clamp(20px, 2.4vw, 32px) var(--row-pad) 16px;
+  padding: clamp(18px, 2.2vw, 30px) var(--row-pad) 16px;
 }
 
 .dir-title {
@@ -812,7 +833,7 @@ html.boot-lock body {
 .dir-title h2 {
   margin: 8px 0 0;
   color: var(--ink);
-  font: 800 clamp(2.6rem, 4.2vw, 4.1rem)/.82 var(--font-display);
+  font: 400 clamp(2.7rem, 4vw, 4.1rem)/.9 var(--font-eyecatch);
   letter-spacing: .005em;
   text-transform: uppercase;
 }
@@ -833,15 +854,15 @@ html.boot-lock body {
 
 .count-num {
   color: var(--orange);
-  font: 800 clamp(2.8rem, 4vw, 4rem)/.78 var(--font-display);
+  font: 400 clamp(2.6rem, 3.7vw, 3.5rem)/.86 var(--font-episode);
   font-variant-numeric: tabular-nums;
   letter-spacing: .01em;
 }
 
 .count-label {
   color: var(--dim);
-  font: 500 .58rem/1.35 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .5rem/1.35 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -849,11 +870,11 @@ html.boot-lock body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 7px 3px;
+  padding: 5px 7px 4px;
   border: 1px solid var(--line-strong);
   color: var(--muted);
-  font: 500 .56rem/1.2 var(--font-mono);
-  letter-spacing: .13em;
+  font: 400 .5rem/1.2 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -888,8 +909,8 @@ html.boot-lock body {
   border-bottom: 1px solid var(--line);
   background: rgba(255, 255, 255, .018);
   color: var(--dim);
-  font: 500 .57rem/1.4 var(--font-mono);
-  letter-spacing: .16em;
+  font: 400 .5rem/1.5 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
@@ -926,8 +947,8 @@ html.boot-lock body {
   align-items: center;
   gap: 14px;
   width: 100%;
-  min-height: 106px;
-  padding: 15px var(--row-pad);
+  min-height: 104px;
+  padding: 16px var(--row-pad);
   background: var(--u-bg);
   box-shadow: inset 3px 0 0 0 var(--u-accent);
   color: var(--u-fg);
@@ -975,7 +996,7 @@ html.boot-lock body {
 
 .unit-id {
   color: var(--u-accent);
-  font: 800 clamp(2rem, 2.6vw, 2.7rem)/.8 var(--font-display);
+  font: 400 clamp(2.2rem, 2.8vw, 2.7rem)/.82 var(--font-episode);
   font-variant-numeric: tabular-nums;
   letter-spacing: .01em;
   transition: color .16s;
@@ -984,7 +1005,7 @@ html.boot-lock body {
 .unit-body {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
   min-width: 0;
 }
 
@@ -992,23 +1013,22 @@ html.boot-lock body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 11px;
+  gap: 6px 12px;
 }
 
 .unit-title {
   color: var(--u-fg);
-  font: 800 clamp(1.65rem, 2.3vw, 2.2rem)/.95 var(--font-display);
-  letter-spacing: .012em;
-  text-transform: uppercase;
+  font: 400 clamp(1.7rem, 2.35vw, 2.3rem)/1.04 var(--font-serif);
+  letter-spacing: .005em;
   transition: color .16s, transform .2s var(--ease);
 }
 
 .unit-lang {
-  padding: 2px 6px 1px;
+  padding: 3px 6px 2px;
   border: 1px solid currentColor;
   color: var(--u-dim);
-  font: 600 .56rem/1.35 var(--font-mono);
-  letter-spacing: .12em;
+  font: 400 .5rem/1.35 var(--font-relay);
+  letter-spacing: .04em;
   text-transform: uppercase;
   white-space: nowrap;
   transition: color .16s, border-color .16s;
@@ -1016,10 +1036,11 @@ html.boot-lock body {
 
 .unit-desc {
   display: -webkit-box;
-  max-width: 66ch;
+  max-width: 64ch;
   overflow: hidden;
   color: var(--u-dim);
-  font: 400 .82rem/1.5 var(--font-mono);
+  font: 400 .86rem/1.5 var(--font-body);
+  letter-spacing: 0;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   line-clamp: 2;
@@ -1029,8 +1050,9 @@ html.boot-lock body {
 .unit-slug {
   overflow-wrap: anywhere;
   color: var(--u-dim);
-  font: 500 .61rem/1.4 var(--font-mono);
-  letter-spacing: .07em;
+  font: 400 .5rem/1.45 var(--font-relay);
+  letter-spacing: .035em;
+  text-transform: uppercase;
   opacity: .82;
   transition: color .16s;
 }
@@ -1046,8 +1068,9 @@ html.boot-lock body {
   justify-self: end;
   gap: 8px;
   color: var(--u-fg);
-  font: 600 .62rem/1 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .54rem/1 var(--font-relay);
+  letter-spacing: .05em;
+  text-transform: uppercase;
   white-space: nowrap;
   transition: color .16s;
 }
@@ -1058,7 +1081,7 @@ html.boot-lock body {
   width: 26px;
   height: 26px;
   border: 1px solid currentColor;
-  font: 500 .95rem/1 var(--font-mono);
+  font: 400 .95rem/1 var(--font-body);
   transition: transform .2s var(--ease), background-color .16s, color .16s;
 }
 
@@ -1069,8 +1092,7 @@ html.boot-lock body {
   min-height: 180px;
   padding: 32px var(--row-pad);
   color: var(--muted);
-  font: 400 .8rem/1.7 var(--font-mono);
-  letter-spacing: .05em;
+  font: 400 .9rem/1.7 var(--font-body);
 }
 
 .dir-foot {
@@ -1091,16 +1113,15 @@ html.boot-lock body {
   gap: 7px;
   min-width: 0;
   color: var(--ink);
-  font: 500 .66rem/1.4 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .56rem/1.5 var(--font-relay);
+  letter-spacing: .05em;
   text-transform: uppercase;
 }
 
 .prompt-sign {
   flex: none;
   color: var(--orange);
-  font-size: .8rem;
-  line-height: 1;
+  font: 400 .75rem/1 var(--font-body);
 }
 
 #dir-status {
@@ -1112,7 +1133,7 @@ html.boot-lock body {
 .caret {
   flex: none;
   width: 7px;
-  height: 12px;
+  height: 11px;
   background: var(--orange);
   animation: caret-blink 1.1s steps(1, end) infinite;
 }
@@ -1120,10 +1141,10 @@ html.boot-lock body {
 .keys {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   color: var(--muted);
-  font: 500 .57rem/1.4 var(--font-mono);
-  letter-spacing: .11em;
+  font: 400 .48rem/1.4 var(--font-relay);
+  letter-spacing: .04em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -1137,14 +1158,14 @@ html.boot-lock body {
 kbd {
   display: inline-grid;
   place-items: center;
-  min-width: 19px;
-  height: 19px;
+  min-width: 18px;
+  height: 18px;
   padding: 0 5px;
   border: 1px solid var(--line-strong);
   background: rgba(255, 255, 255, .035);
   color: var(--ink);
-  font: 600 .55rem/1 var(--font-mono);
-  letter-spacing: .02em;
+  font: 400 .44rem/1 var(--font-relay);
+  letter-spacing: .03em;
 }
 
 /* ---------- Footer ---------- */
@@ -1162,8 +1183,8 @@ kbd {
   height: 38px;
   padding: 0 var(--pad);
   color: var(--muted);
-  font: 500 .6rem/1.4 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .5rem/1.4 var(--font-relay);
+  letter-spacing: .045em;
   text-transform: uppercase;
 }
 
@@ -1190,6 +1211,12 @@ kbd {
 .footer-link:hover {
   border-color: var(--orange);
   color: var(--orange);
+}
+
+.footer-link span {
+  font-family: var(--font-body);
+  font-size: .8rem;
+  line-height: .8;
 }
 
 .footer-end {
@@ -1235,10 +1262,10 @@ kbd {
 }
 
 .lost-code {
-  margin: 20px 0 clamp(18px, 2.6vw, 32px);
+  margin: 24px 0 clamp(22px, 2.6vw, 34px);
   color: var(--ink);
-  font: 900 clamp(8rem, 28vw, 22rem)/.82 var(--font-display);
-  letter-spacing: -.02em;
+  font: 400 clamp(8.5rem, 28vw, 22rem)/.86 var(--font-episode);
+  letter-spacing: -.01em;
 }
 
 .lost-code span {
@@ -1246,22 +1273,22 @@ kbd {
 }
 
 .lost-text {
-  margin-bottom: 28px;
+  margin-bottom: 26px;
   color: var(--muted);
-  font: 500 .84rem/1.7 var(--font-mono);
-  letter-spacing: .05em;
+  font: 400 .9rem/1.6 var(--font-body);
+  letter-spacing: 0;
 }
 
 .lost-home {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 13px 20px;
+  padding: 14px 20px;
   border: 1px solid var(--orange);
   background: var(--orange);
   color: var(--black);
-  font: 600 .68rem/1 var(--font-mono);
-  letter-spacing: .14em;
+  font: 400 .56rem/1 var(--font-relay);
+  letter-spacing: .05em;
   text-decoration: none;
   text-transform: uppercase;
   transition: background-color .16s, color .16s;
@@ -1270,6 +1297,12 @@ kbd {
 .lost-home:hover {
   background: transparent;
   color: var(--orange);
+}
+
+.lost-home span {
+  font-family: var(--font-body);
+  font-size: .85rem;
+  line-height: .8;
 }
 
 /* ---------- Animations ---------- */
@@ -1306,19 +1339,16 @@ kbd {
 @media (min-width: 901px) and (max-height: 800px) {
   :root {
     --topbar-h: 56px;
+    --hero-size: clamp(4.4rem, 7.6vw, 8.4rem);
   }
 
   .hero {
-    padding-top: 24px;
-    padding-bottom: 24px;
+    padding-top: 22px;
+    padding-bottom: 22px;
   }
 
   .hero-heading {
-    margin-top: 20px;
-  }
-
-  .hero-title {
-    font-size: clamp(5.2rem, 9.2vw, 9.2rem);
+    margin-top: 18px;
   }
 
   .hero-lead {
@@ -1327,25 +1357,31 @@ kbd {
   }
 
   .triad {
-    padding-top: 18px;
+    padding-top: 16px;
   }
 
   .readout {
-    margin-top: 12px;
+    margin-top: 10px;
     padding-top: 10px;
   }
 
   .dir-head {
-    padding-top: 20px;
-    padding-bottom: 14px;
+    padding-top: 18px;
+    padding-bottom: 12px;
   }
 
   .dir-title h2 {
-    font-size: clamp(2.6rem, 3.6vw, 3.4rem);
+    margin-top: 6px;
+    font-size: clamp(2.3rem, 3.2vw, 3.1rem);
   }
 
   .count-num {
-    font-size: 3rem;
+    font-size: 2.7rem;
+  }
+
+  .dir-columns {
+    padding-top: 8px;
+    padding-bottom: 8px;
   }
 
   .unit {
@@ -1362,6 +1398,10 @@ kbd {
 }
 
 @media (max-width: 900px) {
+  :root {
+    --hero-size: clamp(5rem, 19vw, 12rem);
+  }
+
   .shell {
     grid-template-columns: minmax(0, 1fr);
     border-right: 0;
@@ -1376,13 +1416,9 @@ kbd {
     padding-right: 26px;
   }
 
-  .hero-title {
-    font-size: clamp(6rem, 18vw, 13rem);
-  }
-
   .hero-lead {
     max-width: 46ch;
-    font-size: .88rem;
+    font-size: .92rem;
   }
 
   .at-field {
@@ -1394,7 +1430,7 @@ kbd {
 
   .triad {
     margin-top: 0;
-    padding-top: 28px;
+    padding-top: 26px;
   }
 
   .triad-box,
@@ -1420,6 +1456,7 @@ kbd {
     --topbar-h: 56px;
     --pad: 16px;
     --row-pad: 16px;
+    --hero-size: clamp(4.8rem, 19vw, 8rem);
   }
 
   .top-status {
@@ -1436,16 +1473,20 @@ kbd {
   }
 
   .brand-main {
-    font-size: 1.55rem;
+    font-size: 1.7rem;
   }
 
   .brand-sub {
-    font-size: .56rem;
-    letter-spacing: .12em;
+    font-size: .46rem;
+    letter-spacing: .035em;
   }
 
   .clock time {
-    font-size: 1.25rem;
+    font-size: 1.02rem;
+  }
+
+  .clock-zone {
+    font-size: .44rem;
   }
 
   .hero {
@@ -1454,12 +1495,8 @@ kbd {
   }
 
   .hero-heading {
-    margin-top: 26px;
+    margin-top: 24px;
     padding-right: 0;
-  }
-
-  .hero-title {
-    font-size: clamp(5.4rem, 22vw, 9.5rem);
   }
 
   .hero-vertical {
@@ -1467,38 +1504,42 @@ kbd {
   }
 
   .hero-lead {
-    margin-top: 18px;
-    font-size: .82rem;
+    margin-top: 16px;
+    font-size: .88rem;
   }
 
   .triad {
-    padding-top: 24px;
+    padding-top: 22px;
   }
 
   .node {
-    grid-template-columns: 22px 86px minmax(40px, 1fr) 34px;
-    font-size: .6rem;
+    grid-template-columns: 24px 90px minmax(40px, 1fr) 38px;
+    font-size: .52rem;
   }
 
   .readout dd {
-    font-size: 1.2rem;
+    font-size: 1.35rem;
   }
 
   .dir-head {
     align-items: flex-start;
-    gap: 12px;
-    padding-top: 20px;
+    gap: 10px;
+    padding-top: 18px;
     padding-bottom: 14px;
   }
 
   .dir-title h2 {
-    font-size: clamp(2.3rem, 9vw, 3.1rem);
+    font-size: clamp(2.2rem, 9vw, 3rem);
   }
 
   .kicker {
-    gap: 6px;
-    font-size: .6rem;
-    letter-spacing: .1em;
+    gap: 5px 6px;
+    font-size: .52rem;
+    letter-spacing: .04em;
+  }
+
+  .kicker .jp {
+    font-size: .64rem;
   }
 
   .file-no {
@@ -1510,16 +1551,17 @@ kbd {
   }
 
   .count-num {
-    font-size: 2.5rem;
+    font-size: 2.4rem;
   }
 
   .count-label {
-    font-size: .54rem;
+    font-size: .46rem;
   }
 
   .sync {
-    font-size: .52rem;
-    letter-spacing: .1em;
+    padding: 4px 6px 3px;
+    font-size: .46rem;
+    letter-spacing: .04em;
   }
 
   .dir-columns {
@@ -1543,13 +1585,13 @@ kbd {
   }
 
   .unit-title {
-    font-size: 1.65rem;
+    font-size: clamp(1.5rem, 6.6vw, 1.85rem);
   }
 
   .unit-desc {
-    font-size: .8rem;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
+    font-size: .86rem;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
   }
 
   .unit-open {
@@ -1571,15 +1613,15 @@ kbd {
   }
 
   .prompt {
-    font-size: .62rem;
-    letter-spacing: .1em;
+    font-size: .52rem;
+    letter-spacing: .04em;
   }
 
   .footer-row {
     gap: 12px;
     height: 38px;
-    font-size: .56rem;
-    letter-spacing: .1em;
+    font-size: .46rem;
+    letter-spacing: .035em;
   }
 
   .footer-end {
@@ -1592,22 +1634,31 @@ kbd {
     padding: 68px 18px 24px;
   }
 
+  .boot-hero {
+    gap: 10px;
+  }
+
+  .boot-mark {
+    width: 38px;
+  }
+
   .boot-title {
+    font-size: clamp(1.85rem, 8vw, 2.4rem);
     white-space: normal;
   }
 
   .boot-top {
-    font-size: .56rem;
-    letter-spacing: .1em;
+    font-size: .46rem;
+    letter-spacing: .035em;
   }
 
   .boot-log {
-    font-size: .7rem;
+    font-size: .76rem;
   }
 
   .boot-bottom {
-    font-size: .56rem;
-    letter-spacing: .1em;
+    font-size: .46rem;
+    letter-spacing: .035em;
   }
 }
 
@@ -1616,8 +1667,12 @@ kbd {
     display: none;
   }
 
+  .brand-main {
+    font-size: 1.65rem;
+  }
+
   .clock time {
-    font-size: 1.15rem;
+    font-size: .98rem;
   }
 
   .unit-title-row {
@@ -1625,16 +1680,16 @@ kbd {
   }
 
   .unit-lang {
-    font-size: .52rem;
+    font-size: .44rem;
   }
 
   .unit-slug {
-    font-size: .56rem;
+    font-size: .46rem;
   }
 
   .triad-head {
-    font-size: .56rem;
-    letter-spacing: .1em;
+    font-size: .46rem;
+    letter-spacing: .03em;
   }
 
   .footer-brand .dim {

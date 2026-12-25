@@ -1,8 +1,13 @@
-Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Copyright 2026 EVA Type Project contributors.
+Copyright 2020 The Arimo Project Authors (https://github.com/googlefonts/arimo)
+Copyright 2026 The Arimo Project Authors (https://github.com/googlefonts/arimo)
+Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
+Copyright 2011 The Michroma Project Authors (https://github.com/googlefonts/Michroma-font)
+Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------

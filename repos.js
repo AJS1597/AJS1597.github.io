@@ -9,7 +9,7 @@ window.PAGES_SNAPSHOT = {
       description: "First-person Three.js Santa sleigh game over Baghdad, Fallujah, and Tel Aviv.",
       language: "JavaScript",
       pushedAt: "2026-12-25T22:19:42Z",
-      pageUrl: "https://ajs1597.github.io/sleigh-bells-over-baghdad/"
+      pageUrl: "https://www.kordindustries.com/sleigh-bells-over-baghdad/"
     },
     {
       name: "deja-mew",
@@ -17,7 +17,7 @@ window.PAGES_SNAPSHOT = {
       description: "A puzzle platformer based around death and rebirth in Godot 4.",
       language: "GDScript",
       pushedAt: "2026-12-14T08:01:14Z",
-      pageUrl: "https://ajs1597.github.io/deja-mew/"
+      pageUrl: "https://www.kordindustries.com/deja-mew/"
     },
     {
       name: "GreenHood_64",
@@ -25,7 +25,7 @@ window.PAGES_SNAPSHOT = {
       description: "A first-person Robin Hood stealth-archer dungeon crawler built with Babylon.js, TypeScript, Vite and pnpm.",
       language: "TypeScript",
       pushedAt: "2026-11-13T20:36:23Z",
-      pageUrl: "https://ajs1597.github.io/GreenHood_64/"
+      pageUrl: "https://www.kordindustries.com/GreenHood_64/"
     },
     {
       name: "The_Labrynth",
@@ -33,7 +33,7 @@ window.PAGES_SNAPSHOT = {
       description: "A browser maze game built with HTML.",
       language: "HTML",
       pushedAt: "2026-09-25T04:37:30Z",
-      pageUrl: "https://ajs1597.github.io/The_Labrynth/"
+      pageUrl: "https://www.kordindustries.com/The_Labrynth/"
     }
   ]
 };
