@@ -1,0 +1,39 @@
+/* Fallback snapshot. app.js refreshes this live from the GitHub API. */
+window.PAGES_SNAPSHOT = {
+  owner: "AJS1597",
+  syncedAt: "2026-12-25T22:30:00.000Z",
+  repos: [
+    {
+      name: "sleigh-bells-over-baghdad",
+      title: "Sleigh Bells Over Baghdad",
+      description: "First-person Three.js Santa sleigh game over Baghdad, Fallujah, and Tel Aviv.",
+      language: "JavaScript",
+      pushedAt: "2026-12-25T22:19:42Z",
+      pageUrl: "https://ajs1597.github.io/sleigh-bells-over-baghdad/"
+    },
+    {
+      name: "deja-mew",
+      title: "Deja Mew",
+      description: "A puzzle platformer based around death and rebirth in Godot 4.",
+      language: "GDScript",
+      pushedAt: "2026-12-14T08:01:14Z",
+      pageUrl: "https://ajs1597.github.io/deja-mew/"
+    },
+    {
+      name: "GreenHood_64",
+      title: "GreenHood 64",
+      description: "A first-person Robin Hood stealth-archer dungeon crawler built with Babylon.js, TypeScript, Vite and pnpm.",
+      language: "TypeScript",
+      pushedAt: "2026-11-13T20:36:23Z",
+      pageUrl: "https://ajs1597.github.io/GreenHood_64/"
+    },
+    {
+      name: "The_Labrynth",
+      title: "The Labrynth",
+      description: "A browser maze game built with HTML.",
+      language: "HTML",
+      pushedAt: "2026-09-25T04:37:30Z",
+      pageUrl: "https://ajs1597.github.io/The_Labrynth/"
+    }
+  ]
+};

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AJS1597 // MAGI TERMINAL</title>
+  <meta name="description" content="MAGI terminal for AJS1597. Select a deployed unit to open its GitHub Page.">
+  <meta name="theme-color" content="#0b0908">
+  <meta property="og:title" content="AJS1597 // MAGI TERMINAL">
+  <meta property="og:description" content="Select a deployed unit to open its GitHub Page.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ajs1597.github.io/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (sessionStorage.getItem('magi-booted') === '1' || reduced) {
+          root.classList.add('booted');
+        }
+        if (reduced) sessionStorage.setItem('magi-booted', '1');
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#units">Skip to unit directory</a>
+
+  <div class="boot" id="boot" role="dialog" aria-modal="true" aria-label="MAGI system startup">
+    <button class="boot-skip" id="boot-skip" type="button">SKIP [ANY KEY]</button>
+    <div class="boot-frame">
+      <div class="boot-top">
+        <span>MAGI SYSTEM // TERMINAL 1597</span>
+        <span>REV 6.6.6</span>
+      </div>
+      <div class="boot-hero">
+        <svg class="boot-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M20 2.5 35.5 11.25v17.5L20 37.5 4.5 28.75v-17.5z"/>
+          <path d="M12.2 28.5 20 9.5l7.8 19M15.2 22.2h9.6"/>
+        </svg>
+        <p class="boot-title">MAGI <span>SYSTEM</span></p>
+      </div>
+      <ol class="boot-log" aria-label="Startup checks">
+        <li class="boot-line"><span>&gt; CORE LINK</span><b>OK</b></li>
+        <li class="boot-line"><span>&gt; MELCHIOR // 01</span><b>LINK</b></li>
+        <li class="boot-line"><span>&gt; BALTHASAR // 02</span><b>LINK</b></li>
+        <li class="boot-line"><span>&gt; CASPER // 03</span><b>LINK</b></li>
+        <li class="boot-line"><span>&gt; GITHUB PAGES CHANNEL</span><b>READY</b></li>
+      </ol>
+      <div class="boot-bar" aria-hidden="true"><span class="boot-bar-fill"></span></div>
+      <div class="boot-bottom">
+        <span id="boot-status">INITIALIZING</span>
+        <span>SYNC RATIO 98.6%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="site" id="site">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="AJS1597 MAGI terminal home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M20 2.5 35.5 11.25v17.5L20 37.5 4.5 28.75v-17.5z"/>
+          <path d="M12.2 28.5 20 9.5l7.8 19M15.2 22.2h9.6"/>
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-main">NER<span>V</span></span>
+          <span class="brand-sub">MAGI SYSTEM // AJS1597</span>
+        </span>
+      </a>
+
+      <p class="top-meta">
+        <span>USER TERMINAL</span>
+        <span class="top-meta-sep" aria-hidden="true">/</span>
+        <span class="jp" lang="ja">公開端末</span>
+      </p>
+
+      <div class="top-right">
+        <p class="top-status"><span class="status-square" aria-hidden="true"></span>LINK ACTIVE</p>
+        <p class="clock"><time id="clock">00:00:00</time><span class="clock-zone">UTC</span></p>
+      </div>
+    </header>
+    <div class="hazard-line" aria-hidden="true"></div>
+
+    <main class="shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <svg class="at-field" viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="240" cy="240" r="220"/>
+            <circle cx="240" cy="240" r="172" stroke-dasharray="3 9"/>
+            <circle cx="240" cy="240" r="118"/>
+            <polygon points="240,32 420,136 420,344 240,448 60,344 60,136"/>
+            <polygon points="240,74 384,158 384,322 240,406 96,322 96,158" stroke-dasharray="2 6"/>
+            <path d="M240 0v480M0 240h480M70 70l340 340M410 70 70 410" opacity=".55"/>
+            <circle cx="240" cy="240" r="5" fill="currentColor" stroke="none"/>
+          </g>
+        </svg>
+
+        <div class="hero-topline">
+          <p class="kicker">PUBLIC ACCESS <span class="kicker-slash">//</span> <span class="jp" lang="ja">公開端末</span></p>
+          <span class="file-no">FILE 01—1597</span>
+        </div>
+
+        <div class="hero-heading">
+          <h1 class="hero-title" id="hero-title" aria-label="AJS 1597">
+            <span class="title-row">AJS</span>
+            <span class="title-row title-row--accent"><span class="title-slash" aria-hidden="true">/</span><span class="title-num">1597</span></span>
+          </h1>
+          <span class="hero-vertical jp" lang="ja" aria-hidden="true">起動準備完了</span>
+        </div>
+
+        <p class="hero-lead">A personal archive of live builds. Choose a <em>deployed unit</em> to open its GitHub Page.</p>
+
+        <div class="triad" aria-label="MAGI link status">
+          <div class="triad-box">
+            <div class="triad-head">
+              <span>MAGI LINK</span>
+              <span class="triad-consensus">CONSENSUS 3/3</span>
+            </div>
+            <div class="node">
+              <span class="node-id">01</span>
+              <span class="node-name">MELCHIOR</span>
+              <span class="node-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="node-state">LINK</span>
+            </div>
+            <div class="node">
+              <span class="node-id">02</span>
+              <span class="node-name">BALTHASAR</span>
+              <span class="node-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-off"></i></span>
+              <span class="node-state">LINK</span>
+            </div>
+            <div class="node">
+              <span class="node-id">03</span>
+              <span class="node-name">CASPER</span>
+              <span class="node-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="node-state">LINK</span>
+            </div>
+          </div>
+        </div>
+
+        <dl class="readout" aria-label="Terminal readout">
+          <div><dt>PILOT</dt><dd>AJS1597</dd></div>
+          <div><dt>UNITS</dt><dd class="readout-accent"><span id="unit-total">04</span></dd></div>
+          <div><dt>SYNC</dt><dd>100%</dd></div>
+        </dl>
+      </section>
+
+      <section class="directory" id="units" aria-labelledby="units-title" tabindex="-1">
+        <header class="dir-head">
+          <div class="dir-title">
+            <p class="kicker">DEPLOYED PAGES <span class="kicker-slash">//</span> <span class="jp" lang="ja">公開機体</span></p>
+            <h2 id="units-title">UNIT DIRECTORY</h2>
+          </div>
+          <div class="dir-meta">
+            <div class="dir-count">
+              <span class="count-num" id="unit-count">04</span>
+              <span class="count-label">UNITS<br>ONLINE</span>
+            </div>
+            <span class="sync" id="sync-state" data-state="snapshot" role="status" aria-live="polite">SNAPSHOT</span>
+          </div>
+        </header>
+
+        <div class="dir-columns" aria-hidden="true">
+          <span>ID</span>
+          <span>PROJECT / DESCRIPTION</span>
+          <span>CHANNEL</span>
+        </div>
+
+        <ol class="units" id="unit-list" aria-label="GitHub Pages projects">
+          <li class="unit-item">
+            <a class="unit" href="https://ajs1597.github.io/sleigh-bells-over-baghdad/" target="_blank" rel="noopener noreferrer" data-repo="sleigh-bells-over-baghdad" aria-label="Open Sleigh Bells Over Baghdad GitHub Page in a new tab">
+              <span class="unit-id">01</span>
+              <span class="unit-body">
+                <span class="unit-title-row"><span class="unit-title">Sleigh Bells Over Baghdad</span><span class="unit-lang">JavaScript</span></span>
+                <span class="unit-desc">First-person Three.js Santa sleigh game over Baghdad, Fallujah, and Tel Aviv.</span>
+                <span class="unit-slug">ajs1597/sleigh-bells-over-baghdad</span>
+              </span>
+              <span class="unit-go"><span class="unit-open">OPEN</span><span class="unit-arrow" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li class="unit-item">
+            <a class="unit" href="https://ajs1597.github.io/deja-mew/" target="_blank" rel="noopener noreferrer" data-repo="deja-mew" aria-label="Open Deja Mew GitHub Page in a new tab">
+              <span class="unit-id">02</span>
+              <span class="unit-body">
+                <span class="unit-title-row"><span class="unit-title">Deja Mew</span><span class="unit-lang">GDScript</span></span>
+                <span class="unit-desc">A puzzle platformer based around death and rebirth in Godot 4.</span>
+                <span class="unit-slug">ajs1597/deja-mew</span>
+              </span>
+              <span class="unit-go"><span class="unit-open">OPEN</span><span class="unit-arrow" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li class="unit-item">
+            <a class="unit" href="https://ajs1597.github.io/GreenHood_64/" target="_blank" rel="noopener noreferrer" data-repo="GreenHood_64" aria-label="Open GreenHood 64 GitHub Page in a new tab">
+              <span class="unit-id">03</span>
+              <span class="unit-body">
+                <span class="unit-title-row"><span class="unit-title">GreenHood 64</span><span class="unit-lang">TypeScript</span></span>
+                <span class="unit-desc">A first-person Robin Hood stealth-archer dungeon crawler built with Babylon.js, TypeScript, Vite and pnpm.</span>
+                <span class="unit-slug">ajs1597/GreenHood_64</span>
+              </span>
+              <span class="unit-go"><span class="unit-open">OPEN</span><span class="unit-arrow" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li class="unit-item">
+            <a class="unit" href="https://ajs1597.github.io/The_Labrynth/" target="_blank" rel="noopener noreferrer" data-repo="The_Labrynth" aria-label="Open The Labrynth GitHub Page in a new tab">
+              <span class="unit-id">04</span>
+              <span class="unit-body">
+                <span class="unit-title-row"><span class="unit-title">The Labrynth</span><span class="unit-lang">HTML</span></span>
+                <span class="unit-desc">A browser maze game built with HTML.</span>
+                <span class="unit-slug">ajs1597/The_Labrynth</span>
+              </span>
+              <span class="unit-go"><span class="unit-open">OPEN</span><span class="unit-arrow" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        </ol>
+
+        <footer class="dir-foot">
+          <p class="prompt">
+            <span class="prompt-sign" aria-hidden="true">▸</span>
+            <span id="dir-status">SELECT A UNIT</span>
+            <span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="keys" aria-hidden="true">
+            <span><kbd>↑</kbd><kbd>↓</kbd> SELECT</span>
+            <span><kbd>ENTER</kbd> OPEN</span>
+            <span><kbd>1</kbd>–<kbd>4</kbd> QUICK</span>
+          </p>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="hazard-line hazard-line--footer" aria-hidden="true"></div>
+      <div class="footer-row">
+        <span class="footer-brand">AJS1597 <span class="dim">// GITHUB PAGES</span></span>
+        <a class="footer-link" href="https://github.com/AJS1597" target="_blank" rel="noopener noreferrer">GITHUB PROFILE <span aria-hidden="true">↗</span></a>
+        <span class="footer-end"><span id="year">2026</span> <span class="dim">// MAGI SYSTEM</span></span>
+      </div>
+    </footer>
+  </div>
+
+  <noscript>
+    <p class="noscript-note">Live sync is off. The four pages above are the latest saved list.</p>
+  </noscript>
+
+  <script src="./repos.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
