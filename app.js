@@ -5,11 +5,10 @@
   var OWNER_SLUG = OWNER.toLowerCase();
   var DEFAULT_BASE = 'https://ajs1597.github.io/';
   var CUSTOM_HOST = 'www.kordindustries.com';
-  var CUSTOM_BASE = 'https://' + CUSTOM_HOST + '/';
   var SELF_REPO = (OWNER + '.github.io').toLowerCase();
   var hostname = window.location.hostname.toLowerCase();
   var onCustomDomain = hostname === CUSTOM_HOST || hostname === 'kordindustries.com';
-  var PAGES_BASE = onCustomDomain ? CUSTOM_BASE : DEFAULT_BASE;
+  var PAGES_BASE = onCustomDomain ? '/' : DEFAULT_BASE;
   var API_URL = 'https://api.github.com/users/' + encodeURIComponent(OWNER) + '/repos?per_page=100&sort=pushed';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -93,12 +92,12 @@
     var fallback = pageUrlFor(name);
     if (typeof candidate !== 'string' || !candidate) return fallback;
     try {
-      var parsed = new URL(candidate);
-      var expected = new URL(PAGES_BASE);
+      var parsed = new URL(candidate, window.location.href);
+      var expected = new URL(fallback, window.location.href);
       var prefix = '/' + name.toLowerCase() + '/';
-      if (parsed.protocol === 'https:' && parsed.hostname === expected.hostname &&
+      if (parsed.hostname === expected.hostname &&
           parsed.pathname.toLowerCase().indexOf(prefix) === 0) {
-        return parsed.href;
+        return onCustomDomain ? parsed.pathname + parsed.search + parsed.hash : parsed.href;
       }
     } catch (error) {}
     return fallback;
