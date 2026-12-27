@@ -15,6 +15,10 @@
 
   /* Titles and fallback descriptions for repos with no description (or no API). */
   var CURATED = {
+    'tea-shop-simulator': {
+      title: 'Tea Shop Simulator',
+      description: 'A cozy first-person tea shop game with 10 levels, farming, and automation.'
+    },
     'sleigh-bells-over-baghdad': {
       title: 'Sleigh Bells Over Baghdad',
       description: 'First-person Three.js Santa sleigh game over Baghdad, Fallujah, and Tel Aviv.'

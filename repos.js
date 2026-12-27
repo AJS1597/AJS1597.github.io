@@ -1,8 +1,16 @@
 /* Fallback snapshot. app.js refreshes this live from the GitHub API. */
 window.PAGES_SNAPSHOT = {
   owner: "AJS1597",
-  syncedAt: "2026-12-25T22:30:00.000Z",
+  syncedAt: "2026-12-27T06:45:00.000Z",
   repos: [
+    {
+      name: "tea-shop-simulator",
+      title: "Tea Shop Simulator",
+      description: "A cozy first-person tea shop game with 10 levels, farming, and automation.",
+      language: "TypeScript",
+      pushedAt: "2026-12-27T06:42:42Z",
+      pageUrl: "https://www.kordindustries.com/tea-shop-simulator/"
+    },
     {
       name: "sleigh-bells-over-baghdad",
       title: "Sleigh Bells Over Baghdad",
