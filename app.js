@@ -33,6 +33,10 @@
     'The_Labrynth': {
       title: 'The Labrynth',
       description: 'A browser maze game built with HTML.'
+    },
+    'EP-racers': {
+      title: 'EP Racers',
+      description: 'Night street-racing free roam in East Providence, Rumford, Riverside and Barrington, RI, built with three.js.'
     }
   };
 

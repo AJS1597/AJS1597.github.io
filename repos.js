@@ -4,6 +4,14 @@ window.PAGES_SNAPSHOT = {
   syncedAt: "2026-12-27T06:45:00.000Z",
   repos: [
     {
+      name: "EP-racers",
+      title: "EP Racers",
+      description: "Night street-racing free roam in East Providence, Rumford, Riverside and Barrington, RI, built with three.js.",
+      language: "JavaScript",
+      pushedAt: "2026-12-29T00:00:00Z",
+      pageUrl: "https://www.kordindustries.com/EP-racers/"
+    },
+    {
       name: "tea-shop-simulator",
       title: "Tea Shop Simulator",
       description: "A cozy first-person tea shop game with 10 levels, farming, and automation.",
